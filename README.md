@@ -6,6 +6,7 @@ Personal repository for daily JavaScript practice, algorithmic exercises, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-02 | [WebSockets Real-time Communication](javascript-mastery/02-async-mastery/day-66-websockets-real-time-communication/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/698e42a53f3e7fe4aede1949ef6512678218927a) |
 | 2026-12-01 | [Closures and Private State](javascript-mastery/01-fundamentals/day-65-02-closures-and-private-state/01-core.js) | `JavaScript` | `Beginner` | [Commit](https://github.com/divya8050/javascript/commit/54138fed1161b0c5a79f8faf11872e230711ce27) |
 | 2026-11-30 | [Async/Await and Error Handling](javascript-mastery/01-fundamentals/day-64-async-await-error-handling/01-core.js) | `JavaScript` | `Intermediate` | [Commit](https://github.com/divya8050/javascript/commit/78820552d67fd43eaf0fd05071b281f99f5c4da6) |
 | 2026-11-29 | [Closures in JavaScript](javascript-mastery/01-fundamentals/day-63-closures-deep-dive/01-core.js) | `JavaScript` | `Intermediate` | [Commit](https://github.com/divya8050/javascript/commit/1ffadbf86ad409f10a2bb0553824b1e183cbaae8) |
