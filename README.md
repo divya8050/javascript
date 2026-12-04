@@ -6,6 +6,7 @@ Personal repository for daily JavaScript practice, algorithmic exercises, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-04 | [Web Workers and Background Processing](javascript-mastery/02-async-mastery/day-68-web-workers-background-processing/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/4cad4508eba10113cd4e540a8e3851b7192278a7) |
 | 2026-12-03 | [Web Workers and Background Tasks](javascript-mastery/02-async-mastery/day-67-web-workers-background-tasks/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/4956a15a3635e46e72facf03d7f40e241a0d76a4) |
 | 2026-12-02 | [WebSockets Real-time Communication](javascript-mastery/02-async-mastery/day-66-websockets-real-time-communication/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/698e42a53f3e7fe4aede1949ef6512678218927a) |
 | 2026-12-01 | [Closures and Private State](javascript-mastery/01-fundamentals/day-65-02-closures-and-private-state/01-core.js) | `JavaScript` | `Beginner` | [Commit](https://github.com/divya8050/javascript/commit/54138fed1161b0c5a79f8faf11872e230711ce27) |
