@@ -6,6 +6,7 @@ Personal repository for daily JavaScript practice, algorithmic exercises, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-09 | [Execution Context and Scope](javascript-mastery/01-fundamentals/day-73-01-execution-context-and-scope/01-core.js) | `JavaScript` | `Beginner` | [Commit](https://github.com/divya8050/javascript/commit/e220dab68c93a867aff3c1af36aa60eb35947e34) |
 | 2026-12-08 | [Web Workers and Multithreading](javascript-mastery/06-advanced-engineering/day-72-web-workers-and-multithreading/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/527577e5e83d249dec549c7538f3ab5d9b710328) |
 | 2026-12-07 | [Closures and Private State](javascript-mastery/01-fundamentals/day-71-02-closures-and-private-state/01-core.js) | `JavaScript` | `Beginner` | [Commit](https://github.com/divya8050/javascript/commit/a2e8529b6f797cb507057302deafb397f33a115f) |
 | 2026-12-06 | [WebSockets Realtime Messaging](javascript-mastery/02-async-mastery/day-70-websockets-realtime-messaging/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/8b816f58066a3ca7f0ab3355b6cefb7f7bc5ca0a) |
