@@ -6,6 +6,7 @@ Personal repository for daily JavaScript practice, algorithmic exercises, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-11 | [Web Workers and Background Processing](javascript-mastery/06-advanced-engineering/day-75-web-workers-background-processing/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/22de02dd39db2114b97a6b1c03537466ada16dc8) |
 | 2026-12-10 | [Day 74 of JavaScript mastery](javascript-mastery/06-advanced-engineering/day-74-day-74-javascript-mastery/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/bb258bb518aefce7a9abc7a4c08a09d8f70ee4ae) |
 | 2026-12-09 | [Execution Context and Scope](javascript-mastery/01-fundamentals/day-73-01-execution-context-and-scope/01-core.js) | `JavaScript` | `Beginner` | [Commit](https://github.com/divya8050/javascript/commit/e220dab68c93a867aff3c1af36aa60eb35947e34) |
 | 2026-12-08 | [Web Workers and Multithreading](javascript-mastery/06-advanced-engineering/day-72-web-workers-and-multithreading/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/527577e5e83d249dec549c7538f3ab5d9b710328) |
