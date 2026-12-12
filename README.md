@@ -6,6 +6,7 @@ Personal repository for daily JavaScript practice, algorithmic exercises, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-12 | [State Management with Proxies](javascript-mastery/06-advanced-engineering/day-76-state-management-with-proxies/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/69ef1b335df974bf2638c764dbf36f0aa43a9342) |
 | 2026-12-11 | [Web Workers and Background Processing](javascript-mastery/06-advanced-engineering/day-75-web-workers-background-processing/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/22de02dd39db2114b97a6b1c03537466ada16dc8) |
 | 2026-12-10 | [Day 74 of JavaScript mastery](javascript-mastery/06-advanced-engineering/day-74-day-74-javascript-mastery/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/bb258bb518aefce7a9abc7a4c08a09d8f70ee4ae) |
 | 2026-12-09 | [Execution Context and Scope](javascript-mastery/01-fundamentals/day-73-01-execution-context-and-scope/01-core.js) | `JavaScript` | `Beginner` | [Commit](https://github.com/divya8050/javascript/commit/e220dab68c93a867aff3c1af36aa60eb35947e34) |
