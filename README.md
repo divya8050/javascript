@@ -6,6 +6,7 @@ Personal repository for daily JavaScript practice, algorithmic exercises, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-14 | [Prototypes and Inheritance](javascript-mastery/01-fundamentals/day-78-03-prototypes-and-inheritance/01-core.js) | `JavaScript` | `Intermediate` | [Commit](https://github.com/divya8050/javascript/commit/4d089ee1e1740e8ef5ba2e72f13fce8b6dfc7bae) |
 | 2026-12-13 | [Closures and Private State](javascript-mastery/01-fundamentals/day-77-02-closures-and-private-state/01-core.js) | `JavaScript` | `Beginner` | [Commit](https://github.com/divya8050/javascript/commit/1022c04c045f81b12b9631fa37bcab5186ce2919) |
 | 2026-12-12 | [State Management with Proxies](javascript-mastery/06-advanced-engineering/day-76-state-management-with-proxies/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/69ef1b335df974bf2638c764dbf36f0aa43a9342) |
 | 2026-12-11 | [Web Workers and Background Processing](javascript-mastery/06-advanced-engineering/day-75-web-workers-background-processing/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/22de02dd39db2114b97a6b1c03537466ada16dc8) |
