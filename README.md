@@ -6,6 +6,7 @@ Personal repository for daily JavaScript practice, algorithmic exercises, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-24 | [Web Workers and Background Threads](javascript-mastery/02-async-mastery/day-88-web-workers-background-threads/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/d109b3b0fda8bb5d824735691902dce1f5dd44c7) |
 | 2026-12-23 | [Web Workers and Background Processing](javascript-mastery/06-advanced-engineering/day-87-web-workers-background-processing/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/3be08b571ef97a8e339b2df9fdf48222fdd14c2b) |
 | 2026-12-22 | [Closures and Private State](javascript-mastery/01-fundamentals/day-86-02-closures-and-private-state/01-core.js) | `JavaScript` | `Beginner` | [Commit](https://github.com/divya8050/javascript/commit/89229b0bdd2193e614cf3793b041de737b8ec09e) |
 | 2026-12-21 | [Web Workers and Background Threads](javascript-mastery/02-async-mastery/day-85-web-workers-and-background-threads/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/b8f245fbcba9f18a70968d9ac28be1c3c33e5c39) |
