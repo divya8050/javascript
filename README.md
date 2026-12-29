@@ -6,6 +6,7 @@ Personal repository for daily JavaScript practice, algorithmic exercises, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-29 | [Web Workers and Parallel Processing](javascript-mastery/02-async-mastery/day-93-web-workers-parallel-processing/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/f1766116c4952fbbffcd40a7280b1ad4c54f520b) |
 | 2026-12-28 | [WebSockets Realtime Messaging](javascript-mastery/02-async-mastery/day-92-websockets-realtime-messaging/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/96d1d713eb23b3824fd201da883cc3ece7f5d186) |
 | 2026-12-27 | [Web Workers and Background Processing](javascript-mastery/02-async-mastery/day-91-web-workers-background-processing/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/5a3ecc59adc18bfaf2b824dae1112fb5dde6fb41) |
 | 2026-12-26 | [Prototypes and Inheritance](javascript-mastery/01-fundamentals/day-90-03-prototypes-and-inheritance/01-core.js) | `JavaScript` | `Intermediate` | [Commit](https://github.com/divya8050/javascript/commit/3fc8a0b502b542f8a0eedfcb60971f6bb7100f33) |
