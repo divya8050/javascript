@@ -6,6 +6,7 @@ Personal repository for daily JavaScript practice, algorithmic exercises, design
 
 | Date | Topic / Problem | Language | Difficulty | Link |
 | :--- | :--- | :--- | :--- | :--- |
+| 2027-01-01 | [Web Workers and Concurrent Processing](javascript-mastery/02-async-mastery/day-96-web-workers-concurrency/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/3c8a39e837627e76158dec2fb530c3cf69eaba7e) |
 | 2026-12-31 | [Web Workers and Parallel Processing](javascript-mastery/06-advanced-engineering/day-95-web-workers-parallel-processing/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/db96c7df3d2adcf7516737ab0502e0a299a8c51a) |
 | 2026-12-30 | [Web Workers and Concurrent Processing](javascript-mastery/02-async-mastery/day-94-web-workers-and-concurrency/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/11a88590540e2d40453f836d4d65e6f72e8e05b9) |
 | 2026-12-29 | [Web Workers and Parallel Processing](javascript-mastery/02-async-mastery/day-93-web-workers-parallel-processing/01-core.js) | `JavaScript` | `Advanced` | [Commit](https://github.com/divya8050/javascript/commit/f1766116c4952fbbffcd40a7280b1ad4c54f520b) |
